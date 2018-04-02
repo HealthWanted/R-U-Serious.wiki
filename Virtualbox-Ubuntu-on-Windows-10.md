@@ -11,7 +11,7 @@
 - Activate the virtualbox window, press **Ctrl+N** to create a new "Virtual Machine" and config it as you wish
 - Click the new Virtual Machine then press the **Start** button on the toolbar.
 
-## VirtualBox Extension Pack -- USB needed
+## VirtualBox Extension Pack -- For USB 
 ### Installation
 - Download the version correspond to your virtualbox: https://www.virtualbox.org/wiki/Downloads
 - Press "Ctrl + G" --> select "Extension" --> Added the virtualbox extension you just downloaded
